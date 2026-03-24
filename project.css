@@ -1,0 +1,492 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(250, 229, 233);
+}
+@media only screen and (max-width:500px){
+
+}
+
+.NavBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    /* background: rgb(139, 57, 57); */
+    background: transparent;
+}
+
+.NavBar .logo img {
+    width: 500px;
+}
+
+.NavBar h3 {
+    font-size: 30px;
+    color: rgb(13, 1, 1);
+}
+
+ul a {
+    font-size: 20px;
+    text-decoration: none;
+    margin: 10px;
+    text-transform: uppercase;
+    font-family: cursive;
+    color: rgb(46, 16, 16);
+}
+
+ul a:hover {
+    background-color: rgb(43, 2, 2);
+    color: #fff;
+    padding: 10px;
+}
+
+.card-contaner {
+    background-color: rgb(250, 229, 233);
+    display: flex;
+    gap: 10rem;
+    margin-top: 5rem;
+    padding: 30px;
+}
+
+.card {
+    background: rgb(150, 174, 150);
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
+    overflow: hidden;
+    text-align: center;
+
+    padding: 30px;
+}
+
+.card img {
+    width: 100%;
+    height: 200%;
+    background: #fff;
+    object-fit: cover;
+    margin: top 20px;
+    /* padding:20px;
+    border-radius: 10px; */
+}
+
+.Special {
+    background-color: rgb(250, 229, 233);
+    padding: 10px;
+}
+
+.rating {
+    font-size: 24px;
+    color: gold;
+}
+
+.heading {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 5px;
+}
+
+.heading p {
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.heading h1 {
+    text-transform: uppercase;
+    color: #630a10;
+    animation: slideRight 1.2s ease-out forwards;
+}
+
+.c-Special {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.left-coffee,
+.right-coffee {
+    width: 30%;
+    padding: 10px;
+    /* margin: 10px; */
+    align-items: start;
+    animation: fade 1s ease-in;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.mid-coffee {
+    width: 30%;
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+}
+
+.mid-coffee img {
+    max-width: 100%;
+    height: auto;
+}
+
+.c-Special {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.c-Special h3 {
+    color: #630a10;
+    font-weight: bold;
+}
+
+.c-Special p {
+    font-size: 20px;
+    padding: 20px;
+}
+
+.card {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.coffee,
+.Coffee Plaza,
+.Our,
+.read {
+    color: #630a10;
+    font-size: 50px;
+}
+
+.special,
+.Gallery,
+.Menu,
+.Top,
+.Latest {
+    color: goldenrod;
+    font-size: 50px;
+}
+
+.gal {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    /* space between columns */
+    background-color: rgb(250, 229, 233);
+    /* margin: 10px; */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.galfirst,
+.galsec,
+.galthird,
+.galfourth {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* space between images */
+}
+.galfirst:hover img{
+transform: scale(1.1);
+}
+.galfirst img{
+    transition: transform 0.4s ease;
+}
+.galsec img,
+.galthird img,
+.galfourth img {}
+
+.gall {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(250, 229, 233);
+}
+
+.gall h1 {
+    animation: slideRight 1.2s ease-out forwards;
+}
+
+@keyframes slideRight {
+    from {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    animation: moveText 2s alternate;
+}
+
+.menu {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(250, 229, 233);
+
+}
+.menu h1{
+     animation: slideRight 1.2s ease-out forwards;
+}
+
+@keyframes moveText {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(50px);
+    }
+}
+
+.menu-item {
+    border-bottom: 2px dashed #999;
+    padding: 20px;
+    background-color: rgb(210, 190, 166);
+}
+
+.menu-item h3 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.menu-item p {
+    font-size: 17px;
+    color: #ccb5ad;
+    color: rgb(171, 123, 2);
+}
+
+.read-post {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(250, 229, 233);
+
+}
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(20px);
+    }
+
+    100% {
+        transform: translateY(0)
+    }
+}
+
+.post-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    animation: bounce 0.5s;
+}
+
+.post {
+    width: 300px;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.post img {
+    width: 100%;
+    height: auto;
+}
+
+.post-dec,
+.context {
+    padding: 15px;
+}
+
+.read-more {
+    color: goldenrod;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.review {
+    font-family: 'Times New Roman', Times, serif;
+    /* background-color: rgb(250, 229, 233);  */
+    display: flex;
+    justify-content: space-between;
+
+}
+.reviews h1{
+     animation: slideRight 1.2s ease-out forwards;
+}
+  @keyframes slideRight {
+    from {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}  
+.review heading p {
+    font-size: 10px;
+}
+
+.reviewcontent {
+    padding: 10px;
+    margin: 10px;
+    font-size: 30px;
+}
+
+.content2 {
+    padding: 10px;
+    margin: 10px;
+}
+
+.whats i,
+.face i,
+.twitter i,
+.youtube i {
+    font-size: 25px;
+    color: white;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.slider {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    background-color: rgb(47, 26, 11);
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.slide1 {
+    margin: 50px;
+}
+
+.slide2 {
+    margin: 50px;
+}
+
+.slide3 {
+    margin: 50px;
+}
+
+.slide4 {
+    margin: 50px;
+}
+
+.reviews {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.graph {
+    padding: 50px 100px;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(30, 7, 7);
+    color: white;
+}
+.graph h1{
+ animation: slideRight 1.2s ease-out forwards;
+}
+.graph-detail {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+/* .silde2-content1{
+    display: flex;
+    justify-content: space-around;
+} */
+.slide3-content2 p {
+    font-size: 25px;
+    /* font-weight: bold; */
+}
+
+.media {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-wrapper {
+    background-color: rgb(250, 229, 233);
+    text-align: center;
+
+}
+
+.button {
+    background-color: rgb(47, 26, 11);}
+  /* animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+} */
+
+.btn {
+    display: inline-block;
+    background-color: brown !important;
+    color: white !important;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 40px;
+    margin-top: 40px;
+}
+
+.btn:hover {
+    background-color: gold;
+    /* golden */
+    color: black;
+    /* text turns black */
+}
+.varities h3:hover{
+animation: bounce 0.5s ease;
+}
+@keyframes bounce{
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(0.3);
+    }
+    100%{
+        transform: scale(0.1);
+    }
+}
+.hours h3{
+   width: 0; 
+   overflow: hidden;
+   white-space: nowrape;
+   border-radius: 3px solid black;
+   animation: hours 3s steps(20) forwards,blink 0.6s infinite;
+}
+@keyframes hours{
+    to{
+        width: 100%;
+    }
+    
+}
+@keyframes blink{50% {
+    border-color: transparent;
+}
+}
